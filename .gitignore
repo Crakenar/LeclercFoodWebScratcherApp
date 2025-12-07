@@ -1,0 +1,7 @@
+build/bin
+node_modules
+frontend/dist
+scraper/go.sum
+go.sum
+test.csv
+build/*
